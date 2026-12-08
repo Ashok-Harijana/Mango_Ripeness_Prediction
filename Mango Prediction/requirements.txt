@@ -1,0 +1,8 @@
+
+streamlit
+tensorflow
+numpy
+keras
+scikit-learn
+joblib
+Pillow
