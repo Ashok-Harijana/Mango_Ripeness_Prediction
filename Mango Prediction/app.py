@@ -1,6 +1,8 @@
 import streamlit as st
 import numpy as np
 import joblib
+import joblib
+print("Joblib version:", joblib.__version__)
 from PIL import Image
 from tensorflow import keras
 from pathlib import Path
