@@ -36,7 +36,7 @@ with st.expander("Important preprocessing note"):
 
 uploaded_file = st.file_uploader(
     "Choose a mango image",
-    type=["jpg", "jpeg", "png", "webp"],
+    type=["jpg", "jpeg", "png", "webp","jfif"],
 )
 
 if uploaded_file is not None:
