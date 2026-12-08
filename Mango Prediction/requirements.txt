@@ -1,8 +1,8 @@
 
-streamlit
-tensorflow
-numpy
-keras
-scikit-learn
-joblib
-Pillow
+
+streamlit>=1.40,<2
+tensorflow==2.18.0
+numpy==1.26.4
+scikit-learn==1.6.1
+joblib>=1.4,<2
+Pillow>=10,<13
