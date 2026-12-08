@@ -1,6 +1,6 @@
 import streamlit as st
 import numpy as np
-import pickle
+import joblib
 from PIL import Image
 from tensorflow import keras
 from pathlib import Path
@@ -16,11 +16,8 @@ st.set_page_config(
 @st.cache_resource
 def load_artifacts():
     model = keras.models.load_model(BASE_DIR / "mango_model.keras", compile=False)
-    with open("mango_scaler.pkl", "rb") as f:
-    scaler = pickle.load(f)
-
-    with open("mango_encoder.pkl", "rb") as f:
-    encoder = pickle.load(f)
+    scaler = joblib.load("mango_scaler.pkl")
+    encoder = joblib.load("mango_encoder.pkl")
     return model, scaler, encoder
 
 st.title("🥭 Mango Ripeness Predictor")
